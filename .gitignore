@@ -1,0 +1,39 @@
+### Python / Django ###
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+*.pot
+*.pyc
+*.pyo
+
+# Django stuff
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Virtual env
+venv/
+env/
+ENV/
+
+### Node / React ###
+node_modules/
+build/
+dist/
+*.lock
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+### OS Files ###
+.DS_Store
+Thumbs.db
+
+### IDE ###
+.idea/
+.vscode/
+*.swp
